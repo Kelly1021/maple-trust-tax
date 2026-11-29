@@ -12,7 +12,7 @@ const en = {
     description:
       'Maple Trust Tax & Advisory provides reliable, convenient, and personalized T1 personal income tax preparation and filing services across British Columbia. We are committed to helping individuals and families file their taxes accurately and maximize eligible benefits and credits.',
     badge1: 'Free Consultation',
-    badge2: 'Prices Starting at $49.99',
+    badge2: 'Prices Starting at $40',
     badge3: 'Online & Remote Service Available',
     cta: 'Get Free Consultation',
   },
@@ -115,7 +115,7 @@ const en = {
       },
       {
         q: 'How much does the service cost?',
-        a: 'Our services start at $49.99 for a basic T1 return. The final fee depends on the complexity of your return. We provide a clear estimate before any work begins — no surprises.',
+        a: 'Our services start at $40 for a basic T1 return. The final fee depends on the complexity of your return. We provide a clear estimate before any work begins — no surprises.',
       },
       {
         q: 'Is my personal information kept confidential?',
